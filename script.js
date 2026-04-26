@@ -823,6 +823,10 @@ function renderHomeView() {
         <span class="rain-drop drop-${i + 1}"></span>
         <span class="rain-ripple ripple-${i + 1}"></span>
       `).join("")}
+      ${Array.from({ length: 8 }, (_, i) => `
+        <span class="leaf-fall leaf-${i + 1}"></span>
+        <span class="leaf-ripple leafripple-${i + 1}"></span>
+      `).join("")}
     </div>
     <section class="panel home-tools-panel">
       <p class="home-explore-title">Explore</p>
@@ -1532,12 +1536,14 @@ function renderDeckCard() {
   ratingButtons.forEach((b) => (b.disabled = !trainState.revealed));
 }
 
-function buildTrainDeck(levelsSelected) {
+function buildTrainDeck(levelsSelected, deckSize = 15) {
   const cards = [];
   levelsSelected.forEach((level) => {
     (appData.flashcards.levels[level] || []).forEach((card) => cards.push({ ...card, level }));
   });
-  return shuffle(cards);
+  const shuffled = shuffle(cards);
+  if (deckSize === "all") return shuffled;
+  return shuffled.slice(0, Math.min(Number(deckSize) || 15, shuffled.length));
 }
 
 function renderTrainView() {
@@ -1546,6 +1552,12 @@ function renderTrainView() {
       <h2>Train Deck Builder</h2>
       <p>Select one or more levels, then generate your flashcard deck.</p>
       <div class="level-picks" id="level-picks"></div>
+      <div class="train-size-select" id="train-size-select" aria-label="Deck size options">
+        <button type="button" class="train-size-option" data-deck-size="7">Deck Size - 7 Cards</button>
+        <button type="button" class="train-size-option is-selected" data-deck-size="15">Deck Size - 15 Cards</button>
+        <button type="button" class="train-size-option" data-deck-size="30">Deck Size - 30 Cards</button>
+        <button type="button" class="train-size-option" data-deck-size="all">Deck Size - All Cards</button>
+      </div>
       <button type="button" class="primary-btn" id="start-deck-button">Start Deck</button>
       <p class="deck-stat deck-size-stat">Deck size: <strong id="deck-size">0</strong></p>
       <div class="deck-progress-dots" id="deck-progress-dots" aria-label="Deck progress"></div>
@@ -1560,16 +1572,37 @@ function renderTrainView() {
   `;
 
   const levelPicks = trainView.querySelector("#level-picks");
+  const selectedLevels = new Set();
+  let selectedDeckSize = 15;
   Object.keys(appData.levels.levels).sort((a, b) => Number(a) - Number(b)).forEach((level) => {
-    const label = document.createElement("label");
-    label.className = "level-pick";
-    label.innerHTML = `<input type="checkbox" value="${level}" /> <span>Level ${level}</span>`;
-    levelPicks.appendChild(label);
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "level-pick";
+    button.dataset.level = level;
+    button.innerHTML = `<span class="level-pick-badge">L${level}</span><strong>Level ${level}</strong><small>${(appData.flashcards.levels[level] || []).length} cards</small>`;
+    button.addEventListener("click", () => {
+      if (selectedLevels.has(level)) {
+        selectedLevels.delete(level);
+        button.classList.remove("is-selected");
+      } else {
+        selectedLevels.add(level);
+        button.classList.add("is-selected");
+      }
+    });
+    levelPicks.appendChild(button);
+  });
+
+  trainView.querySelectorAll(".train-size-option").forEach((button) => {
+    button.addEventListener("click", () => {
+      selectedDeckSize = button.dataset.deckSize === "all" ? "all" : (Number(button.dataset.deckSize) || 15);
+      trainView.querySelectorAll(".train-size-option").forEach((b) => b.classList.remove("is-selected"));
+      button.classList.add("is-selected");
+    });
   });
 
   trainView.querySelector("#start-deck-button").addEventListener("click", () => {
-    const selected = [...trainView.querySelectorAll('.level-pick input:checked')].map((el) => el.value);
-    const deck = buildTrainDeck(selected);
+    const selected = [...selectedLevels];
+    const deck = buildTrainDeck(selected, selectedDeckSize);
     trainState = { queue: deck, revealed: false, initialSize: deck.length, easyCleared: 0 };
     recordDailyAttempt("train");
     incrementStat("train", "deckStarts");
@@ -1704,17 +1737,29 @@ function renderReadView() {
   const map = new Map();
   Object.values(appData.flashcards.levels).forEach((arr) => arr.forEach((c) => map.set(c.kanji, c)));
   const levelPicks = readView.querySelector("#read-level-picks");
+  const selectedLevels = new Set();
   Object.keys(appData.levels.levels).sort((a, b) => Number(a) - Number(b)).forEach((level) => {
-    const label = document.createElement("label");
-    label.className = "level-pick";
-    label.innerHTML = `<input type="checkbox" value="${level}" /> <span>Level ${level}</span>`;
-    levelPicks.appendChild(label);
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "level-pick";
+    button.dataset.level = level;
+    button.innerHTML = `<span class="level-pick-badge">L${level}</span><strong>Level ${level}</strong><small>${(appData.flashcards.levels[level] || []).length} cards</small>`;
+    button.addEventListener("click", () => {
+      if (selectedLevels.has(level)) {
+        selectedLevels.delete(level);
+        button.classList.remove("is-selected");
+      } else {
+        selectedLevels.add(level);
+        button.classList.add("is-selected");
+      }
+    });
+    levelPicks.appendChild(button);
   });
 
   const renderStoryFromSelection = () => {
     recordDailyAttempt("read");
     incrementStat("read", "storiesGenerated");
-    const selected = [...readView.querySelectorAll('.level-pick input:checked')].map((el) => el.value);
+    const selected = [...selectedLevels];
     const result = buildReadStory(selected, map);
     readSessionState = {
       selectedLevels: selected,

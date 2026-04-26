@@ -1,0 +1,1393 @@
+{
+  "name": "Kanji",
+  "version": 2,
+  "levels": {
+    "1": [
+      {
+        "kanji": "人",
+        "meaning": "person",
+        "onyomi": ["ジン", "ニン"],
+        "kunyomi": ["ひと"],
+        "examples": [
+          { "jp": "日本人", "en": "Japanese person" },
+          { "jp": "三人", "en": "three people" },
+          { "jp": "人気", "en": "popularity" }
+        ]
+      },
+      {
+        "kanji": "男",
+        "meaning": "man, male",
+        "onyomi": ["ダン", "ナン"],
+        "kunyomi": ["おとこ"],
+        "examples": [
+          { "jp": "男の子", "en": "boy" },
+          { "jp": "男性", "en": "male" },
+          { "jp": "長男", "en": "eldest son" }
+        ]
+      },
+      {
+        "kanji": "女",
+        "meaning": "woman, female",
+        "onyomi": ["ジョ", "ニョ"],
+        "kunyomi": ["おんな", "め"],
+        "examples": [
+          { "jp": "女の子", "en": "girl" },
+          { "jp": "女性", "en": "female, woman" },
+          { "jp": "長女", "en": "eldest daughter" }
+        ]
+      },
+      {
+        "kanji": "子",
+        "meaning": "child",
+        "onyomi": ["シ", "ス"],
+        "kunyomi": ["こ"],
+        "examples": [
+          { "jp": "子ども", "en": "child" },
+          { "jp": "女の子", "en": "girl" },
+          { "jp": "男子", "en": "boy, male student" }
+        ]
+      },
+      {
+        "kanji": "母",
+        "meaning": "mother",
+        "onyomi": ["ボ"],
+        "kunyomi": ["はは"],
+        "examples": [
+          { "jp": "母", "en": "my mother" },
+          { "jp": "お母さん", "en": "mother (polite)" },
+          { "jp": "母国", "en": "mother country" }
+        ]
+      },
+      {
+        "kanji": "父",
+        "meaning": "father",
+        "onyomi": ["フ"],
+        "kunyomi": ["ちち"],
+        "examples": [
+          { "jp": "父", "en": "my father" },
+          { "jp": "お父さん", "en": "father (polite)" },
+          { "jp": "父母", "en": "parents" }
+        ]
+      },
+      {
+        "kanji": "友",
+        "meaning": "friend",
+        "onyomi": ["ユウ"],
+        "kunyomi": ["とも"],
+        "examples": [
+          { "jp": "友だち", "en": "friend" },
+          { "jp": "友人", "en": "friend (formal)" },
+          { "jp": "親友", "en": "close friend" }
+        ]
+      },
+      {
+        "kanji": "日",
+        "meaning": "day, sun",
+        "onyomi": ["ニチ", "ジツ"],
+        "kunyomi": ["ひ", "か"],
+        "examples": [
+          { "jp": "日本", "en": "Japan" },
+          { "jp": "毎日", "en": "every day" },
+          { "jp": "日曜日", "en": "Sunday" }
+        ]
+      },
+      {
+        "kanji": "月",
+        "meaning": "month, moon",
+        "onyomi": ["ゲツ", "ガツ"],
+        "kunyomi": ["つき"],
+        "examples": [
+          { "jp": "月曜日", "en": "Monday" },
+          { "jp": "今月", "en": "this month" },
+          { "jp": "一月", "en": "January" }
+        ]
+      },
+      {
+        "kanji": "火",
+        "meaning": "fire",
+        "onyomi": ["カ"],
+        "kunyomi": ["ひ"],
+        "examples": [
+          { "jp": "火曜日", "en": "Tuesday" },
+          { "jp": "火山", "en": "volcano" },
+          { "jp": "火事", "en": "fire accident" }
+        ]
+      },
+      {
+        "kanji": "水",
+        "meaning": "water",
+        "onyomi": ["スイ"],
+        "kunyomi": ["みず"],
+        "examples": [
+          { "jp": "水曜日", "en": "Wednesday" },
+          { "jp": "水道", "en": "water supply" },
+          { "jp": "飲み水", "en": "drinking water" }
+        ]
+      },
+      {
+        "kanji": "木",
+        "meaning": "tree, wood",
+        "onyomi": ["モク", "ボク"],
+        "kunyomi": ["き", "こ"],
+        "examples": [
+          { "jp": "木曜日", "en": "Thursday" },
+          { "jp": "木の下", "en": "under the tree" },
+          { "jp": "木材", "en": "wood materials" }
+        ]
+      },
+      {
+        "kanji": "金",
+        "meaning": "gold, money",
+        "onyomi": ["キン", "コン"],
+        "kunyomi": ["かね"],
+        "examples": [
+          { "jp": "金曜日", "en": "Friday" },
+          { "jp": "お金", "en": "money" },
+          { "jp": "金魚", "en": "goldfish" }
+        ]
+      },
+      {
+        "kanji": "土",
+        "meaning": "soil, earth",
+        "onyomi": ["ド", "ト"],
+        "kunyomi": ["つち"],
+        "examples": [
+          { "jp": "土曜日", "en": "Saturday" },
+          { "jp": "土地", "en": "land" },
+          { "jp": "土山", "en": "earthen mound" }
+        ]
+      },
+      {
+        "kanji": "本",
+        "meaning": "book, origin",
+        "onyomi": ["ホン"],
+        "kunyomi": ["もと"],
+        "examples": [
+          { "jp": "本", "en": "book" },
+          { "jp": "日本", "en": "Japan" },
+          { "jp": "本当", "en": "truth, really" }
+        ]
+      },
+      {
+        "kanji": "川",
+        "meaning": "river",
+        "onyomi": ["セン"],
+        "kunyomi": ["かわ"],
+        "examples": [
+          { "jp": "川", "en": "river" },
+          { "jp": "川口", "en": "river mouth" },
+          { "jp": "川上", "en": "upstream" }
+        ]
+      },
+      {
+        "kanji": "花",
+        "meaning": "flower",
+        "onyomi": ["カ"],
+        "kunyomi": ["はな"],
+        "examples": [
+          { "jp": "花", "en": "flower" },
+          { "jp": "花見", "en": "flower viewing" },
+          { "jp": "花火", "en": "fireworks" }
+        ]
+      },
+      {
+        "kanji": "気",
+        "meaning": "spirit, feeling, air",
+        "onyomi": ["キ", "ケ"],
+        "kunyomi": [],
+        "examples": [
+          { "jp": "元気", "en": "healthy, energetic" },
+          { "jp": "天気", "en": "weather" },
+          { "jp": "人気", "en": "popularity" }
+        ]
+      },
+      {
+        "kanji": "魚",
+        "meaning": "fish",
+        "onyomi": ["ギョ"],
+        "kunyomi": ["さかな", "うお"],
+        "examples": [
+          { "jp": "魚", "en": "fish" },
+          { "jp": "金魚", "en": "goldfish" },
+          { "jp": "魚市場", "en": "fish market" }
+        ]
+      },
+      {
+        "kanji": "天",
+        "meaning": "heaven, sky",
+        "onyomi": ["テン"],
+        "kunyomi": ["あま", "あめ"],
+        "examples": [
+          { "jp": "天気", "en": "weather" },
+          { "jp": "天国", "en": "heaven" },
+          { "jp": "天才", "en": "genius" }
+        ]
+      },
+      {
+        "kanji": "空",
+        "meaning": "sky, empty",
+        "onyomi": ["クウ"],
+        "kunyomi": ["そら", "あく", "から"],
+        "examples": [
+          { "jp": "空", "en": "sky" },
+          { "jp": "空気", "en": "air" },
+          { "jp": "空港", "en": "airport" }
+        ]
+      },
+      {
+        "kanji": "山",
+        "meaning": "mountain",
+        "onyomi": ["サン"],
+        "kunyomi": ["やま"],
+        "examples": [
+          { "jp": "山", "en": "mountain" },
+          { "jp": "火山", "en": "volcano" },
+          { "jp": "富士山", "en": "Mt. Fuji" }
+        ]
+      },
+      {
+        "kanji": "雨",
+        "meaning": "rain",
+        "onyomi": ["ウ"],
+        "kunyomi": ["あめ", "あま"],
+        "examples": [
+          { "jp": "雨", "en": "rain" },
+          { "jp": "大雨", "en": "heavy rain" },
+          { "jp": "雨水", "en": "rainwater" }
+        ]
+      },
+      {
+        "kanji": "車",
+        "meaning": "car, vehicle",
+        "onyomi": ["シャ"],
+        "kunyomi": ["くるま"],
+        "examples": [
+          { "jp": "車", "en": "car" },
+          { "jp": "電車", "en": "train" },
+          { "jp": "車道", "en": "roadway" }
+        ]
+      },
+      {
+        "kanji": "耳",
+        "meaning": "ear",
+        "onyomi": ["ジ"],
+        "kunyomi": ["みみ"],
+        "examples": [
+          { "jp": "耳", "en": "ear" },
+          { "jp": "耳鼻科", "en": "ENT department" },
+          { "jp": "耳元", "en": "near one's ear" }
+        ]
+      },
+      {
+        "kanji": "手",
+        "meaning": "hand",
+        "onyomi": ["シュ"],
+        "kunyomi": ["て"],
+        "examples": [
+          { "jp": "手", "en": "hand" },
+          { "jp": "上手", "en": "skillful" },
+          { "jp": "手紙", "en": "letter" }
+        ]
+      },
+      {
+        "kanji": "足",
+        "meaning": "foot, leg, enough",
+        "onyomi": ["ソク"],
+        "kunyomi": ["あし", "た"],
+        "examples": [
+          { "jp": "足", "en": "foot, leg" },
+          { "jp": "足りる", "en": "to be enough" },
+          { "jp": "不足", "en": "shortage" }
+        ]
+      },
+      {
+        "kanji": "目",
+        "meaning": "eye",
+        "onyomi": ["モク"],
+        "kunyomi": ["め", "ま"],
+        "examples": [
+          { "jp": "目", "en": "eye" },
+          { "jp": "目上", "en": "one's superior" },
+          { "jp": "一日目", "en": "first day" }
+        ]
+      },
+      {
+        "kanji": "口",
+        "meaning": "mouth",
+        "onyomi": ["コウ", "ク"],
+        "kunyomi": ["くち"],
+        "examples": [
+          { "jp": "口", "en": "mouth" },
+          { "jp": "人口", "en": "population" },
+          { "jp": "出口", "en": "exit" }
+        ]
+      },
+      {
+        "kanji": "名",
+        "meaning": "name",
+        "onyomi": ["メイ", "ミョウ"],
+        "kunyomi": ["な"],
+        "examples": [
+          { "jp": "名前", "en": "name" },
+          { "jp": "有名", "en": "famous" },
+          { "jp": "名人", "en": "master, expert" }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "kanji": "見",
+        "meaning": "see, look",
+        "onyomi": ["ケン"],
+        "kunyomi": ["みる", "みえる", "みせる"],
+        "examples": [
+          { "jp": "見る", "en": "to see" },
+          { "jp": "見学", "en": "study tour" },
+          { "jp": "意見", "en": "opinion" }
+        ]
+      },
+      {
+        "kanji": "聞",
+        "meaning": "hear, ask",
+        "onyomi": ["ブン", "モン"],
+        "kunyomi": ["きく", "きこえる"],
+        "examples": [
+          { "jp": "聞く", "en": "to hear, to ask" },
+          { "jp": "新聞", "en": "newspaper" },
+          { "jp": "聞こえる", "en": "to be heard" }
+        ]
+      },
+      {
+        "kanji": "書",
+        "meaning": "write",
+        "onyomi": ["ショ"],
+        "kunyomi": ["かく"],
+        "examples": [
+          { "jp": "書く", "en": "to write" },
+          { "jp": "辞書", "en": "dictionary" },
+          { "jp": "読書", "en": "reading books" }
+        ]
+      },
+      {
+        "kanji": "読",
+        "meaning": "read",
+        "onyomi": ["ドク", "トク"],
+        "kunyomi": ["よむ"],
+        "examples": [
+          { "jp": "読む", "en": "to read" },
+          { "jp": "読書", "en": "reading books" },
+          { "jp": "音読", "en": "reading aloud" }
+        ]
+      },
+      {
+        "kanji": "話",
+        "meaning": "talk, story",
+        "onyomi": ["ワ"],
+        "kunyomi": ["はなす", "はなし"],
+        "examples": [
+          { "jp": "話す", "en": "to speak" },
+          { "jp": "会話", "en": "conversation" },
+          { "jp": "電話", "en": "telephone" }
+        ]
+      },
+      {
+        "kanji": "買",
+        "meaning": "buy",
+        "onyomi": ["バイ"],
+        "kunyomi": ["かう"],
+        "examples": [
+          { "jp": "買う", "en": "to buy" },
+          { "jp": "買い物", "en": "shopping" },
+          { "jp": "売買", "en": "trade" }
+        ]
+      },
+      {
+        "kanji": "行",
+        "meaning": "go",
+        "onyomi": ["コウ", "ギョウ"],
+        "kunyomi": ["いく", "ゆく", "おこなう"],
+        "examples": [
+          { "jp": "行く", "en": "to go" },
+          { "jp": "銀行", "en": "bank" },
+          { "jp": "旅行", "en": "travel" }
+        ]
+      },
+      {
+        "kanji": "出",
+        "meaning": "exit, put out",
+        "onyomi": ["シュツ", "スイ"],
+        "kunyomi": ["でる", "だす"],
+        "examples": [
+          { "jp": "出る", "en": "to go out" },
+          { "jp": "出口", "en": "exit" },
+          { "jp": "提出", "en": "submission" }
+        ]
+      },
+      {
+        "kanji": "入",
+        "meaning": "enter, insert",
+        "onyomi": ["ニュウ"],
+        "kunyomi": ["はいる", "いれる"],
+        "examples": [
+          { "jp": "入る", "en": "to enter" },
+          { "jp": "入口", "en": "entrance" },
+          { "jp": "入学", "en": "school admission" }
+        ]
+      },
+      {
+        "kanji": "休",
+        "meaning": "rest",
+        "onyomi": ["キュウ"],
+        "kunyomi": ["やすむ", "やすみ"],
+        "examples": [
+          { "jp": "休む", "en": "to rest, to be absent" },
+          { "jp": "休日", "en": "holiday" },
+          { "jp": "休み時間", "en": "break time" }
+        ]
+      },
+      {
+        "kanji": "食",
+        "meaning": "eat, food",
+        "onyomi": ["ショク", "ジキ"],
+        "kunyomi": ["たべる", "くう"],
+        "examples": [
+          { "jp": "食べる", "en": "to eat" },
+          { "jp": "食事", "en": "meal" },
+          { "jp": "食堂", "en": "cafeteria" }
+        ]
+      },
+      {
+        "kanji": "飲",
+        "meaning": "drink",
+        "onyomi": ["イン"],
+        "kunyomi": ["のむ"],
+        "examples": [
+          { "jp": "飲む", "en": "to drink" },
+          { "jp": "飲み物", "en": "drink, beverage" },
+          { "jp": "飲食店", "en": "restaurant, eatery" }
+        ]
+      },
+      {
+        "kanji": "言",
+        "meaning": "say, word",
+        "onyomi": ["ゲン", "ゴン"],
+        "kunyomi": ["いう", "こと"],
+        "examples": [
+          { "jp": "言う", "en": "to say" },
+          { "jp": "言葉", "en": "word, language" },
+          { "jp": "発言", "en": "remark" }
+        ]
+      },
+      {
+        "kanji": "立",
+        "meaning": "stand",
+        "onyomi": ["リツ", "リュウ"],
+        "kunyomi": ["たつ", "たてる"],
+        "examples": [
+          { "jp": "立つ", "en": "to stand" },
+          { "jp": "国立", "en": "national" },
+          { "jp": "立入禁止", "en": "no entry" }
+        ]
+      },
+      {
+        "kanji": "来",
+        "meaning": "come",
+        "onyomi": ["ライ"],
+        "kunyomi": ["くる", "きたる"],
+        "examples": [
+          { "jp": "来る", "en": "to come" },
+          { "jp": "来年", "en": "next year" },
+          { "jp": "未来", "en": "future" }
+        ]
+      },
+      {
+        "kanji": "語",
+        "meaning": "language, word",
+        "onyomi": ["ゴ"],
+        "kunyomi": ["かたる"],
+        "examples": [
+          { "jp": "日本語", "en": "Japanese language" },
+          { "jp": "英語", "en": "English language" },
+          { "jp": "単語", "en": "vocabulary word" }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "kanji": "店",
+        "meaning": "shop, store",
+        "onyomi": ["テン"],
+        "kunyomi": ["みせ"],
+        "examples": [
+          { "jp": "店", "en": "store" },
+          { "jp": "書店", "en": "bookstore" },
+          { "jp": "飲食店", "en": "restaurant, eatery" }
+        ]
+      },
+      {
+        "kanji": "駅",
+        "meaning": "station",
+        "onyomi": ["エキ"],
+        "kunyomi": [],
+        "examples": [
+          { "jp": "駅", "en": "station" },
+          { "jp": "東京駅", "en": "Tokyo Station" },
+          { "jp": "駅前", "en": "in front of a station" }
+        ]
+      },
+      {
+        "kanji": "道",
+        "meaning": "road, way",
+        "onyomi": ["ドウ", "トウ"],
+        "kunyomi": ["みち"],
+        "examples": [
+          { "jp": "道", "en": "road" },
+          { "jp": "歩道", "en": "sidewalk" },
+          { "jp": "北海道", "en": "Hokkaido" }
+        ]
+      },
+      {
+        "kanji": "社",
+        "meaning": "company, shrine",
+        "onyomi": ["シャ"],
+        "kunyomi": ["やしろ"],
+        "examples": [
+          { "jp": "会社", "en": "company" },
+          { "jp": "神社", "en": "Shinto shrine" },
+          { "jp": "社会", "en": "society" }
+        ]
+      },
+      {
+        "kanji": "国",
+        "meaning": "country",
+        "onyomi": ["コク"],
+        "kunyomi": ["くに"],
+        "examples": [
+          { "jp": "国", "en": "country" },
+          { "jp": "外国", "en": "foreign country" },
+          { "jp": "中国", "en": "China" }
+        ]
+      },
+      {
+        "kanji": "電",
+        "meaning": "electricity",
+        "onyomi": ["デン"],
+        "kunyomi": [],
+        "examples": [
+          { "jp": "電車", "en": "train" },
+          { "jp": "電話", "en": "telephone" },
+          { "jp": "電気", "en": "electricity" }
+        ]
+      },
+      {
+        "kanji": "外",
+        "meaning": "outside",
+        "onyomi": ["ガイ", "ゲ"],
+        "kunyomi": ["そと", "ほか"],
+        "examples": [
+          { "jp": "外", "en": "outside" },
+          { "jp": "外国", "en": "foreign country" },
+          { "jp": "海外", "en": "overseas" }
+        ]
+      },
+      {
+        "kanji": "学",
+        "meaning": "study, learning",
+        "onyomi": ["ガク"],
+        "kunyomi": ["まなぶ"],
+        "examples": [
+          { "jp": "学校", "en": "school" },
+          { "jp": "学生", "en": "student" },
+          { "jp": "大学", "en": "university" }
+        ]
+      },
+      {
+        "kanji": "校",
+        "meaning": "school",
+        "onyomi": ["コウ"],
+        "kunyomi": [],
+        "examples": [
+          { "jp": "学校", "en": "school" },
+          { "jp": "高校", "en": "high school" },
+          { "jp": "校長", "en": "principal" }
+        ]
+      },
+      {
+        "kanji": "生",
+        "meaning": "life, birth, raw",
+        "onyomi": ["セイ", "ショウ"],
+        "kunyomi": ["いきる", "うまれる", "なま"],
+        "examples": [
+          { "jp": "学生", "en": "student" },
+          { "jp": "先生", "en": "teacher" },
+          { "jp": "生活", "en": "daily life" }
+        ]
+      },
+      {
+        "kanji": "上",
+        "meaning": "up, above",
+        "onyomi": ["ジョウ"],
+        "kunyomi": ["うえ", "あがる", "のぼる"],
+        "examples": [
+          { "jp": "上", "en": "up, above" },
+          { "jp": "上手", "en": "skillful" },
+          { "jp": "上京", "en": "going to Tokyo" }
+        ]
+      },
+      {
+        "kanji": "下",
+        "meaning": "down, below",
+        "onyomi": ["カ", "ゲ"],
+        "kunyomi": ["した", "さがる", "くだる"],
+        "examples": [
+          { "jp": "下", "en": "down, below" },
+          { "jp": "地下", "en": "underground" },
+          { "jp": "下手", "en": "unskillful" }
+        ]
+      },
+      {
+        "kanji": "中",
+        "meaning": "middle, inside",
+        "onyomi": ["チュウ"],
+        "kunyomi": ["なか"],
+        "examples": [
+          { "jp": "中", "en": "inside, middle" },
+          { "jp": "中国", "en": "China" },
+          { "jp": "一年中", "en": "all year round" }
+        ]
+      },
+      {
+        "kanji": "北",
+        "meaning": "north",
+        "onyomi": ["ホク"],
+        "kunyomi": ["きた"],
+        "examples": [
+          { "jp": "北", "en": "north" },
+          { "jp": "北口", "en": "north exit" },
+          { "jp": "北海道", "en": "Hokkaido" }
+        ]
+      },
+      {
+        "kanji": "南",
+        "meaning": "south",
+        "onyomi": ["ナン"],
+        "kunyomi": ["みなみ"],
+        "examples": [
+          { "jp": "南", "en": "south" },
+          { "jp": "南口", "en": "south exit" },
+          { "jp": "南米", "en": "South America" }
+        ]
+      },
+      {
+        "kanji": "西",
+        "meaning": "west",
+        "onyomi": ["セイ", "サイ"],
+        "kunyomi": ["にし"],
+        "examples": [
+          { "jp": "西", "en": "west" },
+          { "jp": "関西", "en": "Kansai region" },
+          { "jp": "西口", "en": "west exit" }
+        ]
+      },
+      {
+        "kanji": "東",
+        "meaning": "east",
+        "onyomi": ["トウ"],
+        "kunyomi": ["ひがし"],
+        "examples": [
+          { "jp": "東", "en": "east" },
+          { "jp": "東京", "en": "Tokyo" },
+          { "jp": "東口", "en": "east exit" }
+        ]
+      },
+      {
+        "kanji": "右",
+        "meaning": "right",
+        "onyomi": ["ウ", "ユウ"],
+        "kunyomi": ["みぎ"],
+        "examples": [
+          { "jp": "右", "en": "right side" },
+          { "jp": "右手", "en": "right hand" },
+          { "jp": "左右", "en": "left and right" }
+        ]
+      },
+      {
+        "kanji": "左",
+        "meaning": "left",
+        "onyomi": ["サ"],
+        "kunyomi": ["ひだり"],
+        "examples": [
+          { "jp": "左", "en": "left side" },
+          { "jp": "左手", "en": "left hand" },
+          { "jp": "左右", "en": "left and right" }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "kanji": "一",
+        "meaning": "one",
+        "onyomi": ["イチ", "イツ"],
+        "kunyomi": ["ひと"],
+        "examples": [
+          { "jp": "一つ", "en": "one (thing)" },
+          { "jp": "一人", "en": "one person" },
+          { "jp": "一日", "en": "one day, first day" }
+        ]
+      },
+      {
+        "kanji": "二",
+        "meaning": "two",
+        "onyomi": ["ニ"],
+        "kunyomi": ["ふた"],
+        "examples": [
+          { "jp": "二つ", "en": "two (things)" },
+          { "jp": "二人", "en": "two people" },
+          { "jp": "二月", "en": "February" }
+        ]
+      },
+      {
+        "kanji": "三",
+        "meaning": "three",
+        "onyomi": ["サン"],
+        "kunyomi": ["みっ", "み"],
+        "examples": [
+          { "jp": "三つ", "en": "three (things)" },
+          { "jp": "三人", "en": "three people" },
+          { "jp": "三月", "en": "March" }
+        ]
+      },
+      {
+        "kanji": "四",
+        "meaning": "four",
+        "onyomi": ["シ"],
+        "kunyomi": ["よん", "よ", "よっ"],
+        "examples": [
+          { "jp": "四つ", "en": "four (things)" },
+          { "jp": "四人", "en": "four people" },
+          { "jp": "四月", "en": "April" }
+        ]
+      },
+      {
+        "kanji": "五",
+        "meaning": "five",
+        "onyomi": ["ゴ"],
+        "kunyomi": ["いつ"],
+        "examples": [
+          { "jp": "五つ", "en": "five (things)" },
+          { "jp": "五月", "en": "May" },
+          { "jp": "五分", "en": "five minutes" }
+        ]
+      },
+      {
+        "kanji": "六",
+        "meaning": "six",
+        "onyomi": ["ロク"],
+        "kunyomi": ["む", "むっ"],
+        "examples": [
+          { "jp": "六つ", "en": "six (things)" },
+          { "jp": "六月", "en": "June" },
+          { "jp": "六時", "en": "six o'clock" }
+        ]
+      },
+      {
+        "kanji": "七",
+        "meaning": "seven",
+        "onyomi": ["シチ"],
+        "kunyomi": ["なな", "なの"],
+        "examples": [
+          { "jp": "七つ", "en": "seven (things)" },
+          { "jp": "七月", "en": "July" },
+          { "jp": "七時", "en": "seven o'clock" }
+        ]
+      },
+      {
+        "kanji": "八",
+        "meaning": "eight",
+        "onyomi": ["ハチ"],
+        "kunyomi": ["や", "やっ", "よう"],
+        "examples": [
+          { "jp": "八つ", "en": "eight (things)" },
+          { "jp": "八月", "en": "August" },
+          { "jp": "八時", "en": "eight o'clock" }
+        ]
+      },
+      {
+        "kanji": "九",
+        "meaning": "nine",
+        "onyomi": ["キュウ", "ク"],
+        "kunyomi": ["ここの", "ここのつ"],
+        "examples": [
+          { "jp": "九つ", "en": "nine (things)" },
+          { "jp": "九月", "en": "September" },
+          { "jp": "九時", "en": "nine o'clock" }
+        ]
+      },
+      {
+        "kanji": "十",
+        "meaning": "ten",
+        "onyomi": ["ジュウ", "ジッ"],
+        "kunyomi": ["とお"],
+        "examples": [
+          { "jp": "十", "en": "ten" },
+          { "jp": "十月", "en": "October" },
+          { "jp": "十分", "en": "ten minutes, enough" }
+        ]
+      },
+      {
+        "kanji": "百",
+        "meaning": "hundred",
+        "onyomi": ["ヒャク"],
+        "kunyomi": [],
+        "examples": [
+          { "jp": "百円", "en": "100 yen" },
+          { "jp": "百人", "en": "100 people" },
+          { "jp": "百科事典", "en": "encyclopedia" }
+        ]
+      },
+      {
+        "kanji": "千",
+        "meaning": "thousand",
+        "onyomi": ["セン"],
+        "kunyomi": ["ち"],
+        "examples": [
+          { "jp": "千円", "en": "1,000 yen" },
+          { "jp": "千人", "en": "1,000 people" },
+          { "jp": "千年", "en": "one thousand years" }
+        ]
+      },
+      {
+        "kanji": "万",
+        "meaning": "ten thousand",
+        "onyomi": ["マン", "バン"],
+        "kunyomi": ["よろず"],
+        "examples": [
+          { "jp": "一万円", "en": "10,000 yen" },
+          { "jp": "万人", "en": "many people" },
+          { "jp": "万年筆", "en": "fountain pen" }
+        ]
+      },
+      {
+        "kanji": "円",
+        "meaning": "yen, circle",
+        "onyomi": ["エン"],
+        "kunyomi": ["まる"],
+        "examples": [
+          { "jp": "百円", "en": "100 yen" },
+          { "jp": "円い", "en": "round" },
+          { "jp": "円高", "en": "strong yen" }
+        ]
+      },
+      {
+        "kanji": "年",
+        "meaning": "year",
+        "onyomi": ["ネン"],
+        "kunyomi": ["とし"],
+        "examples": [
+          { "jp": "一年", "en": "one year" },
+          { "jp": "今年", "en": "this year" },
+          { "jp": "来年", "en": "next year" }
+        ]
+      },
+      {
+        "kanji": "時",
+        "meaning": "time, hour",
+        "onyomi": ["ジ"],
+        "kunyomi": ["とき"],
+        "examples": [
+          { "jp": "時", "en": "time" },
+          { "jp": "三時", "en": "3 o'clock" },
+          { "jp": "時間", "en": "time span" }
+        ]
+      },
+      {
+        "kanji": "間",
+        "meaning": "interval, between",
+        "onyomi": ["カン", "ケン"],
+        "kunyomi": ["あいだ", "ま"],
+        "examples": [
+          { "jp": "時間", "en": "time span" },
+          { "jp": "人間", "en": "human being" },
+          { "jp": "この間", "en": "the other day" }
+        ]
+      },
+      {
+        "kanji": "分",
+        "meaning": "minute, part, understand",
+        "onyomi": ["ブン", "フン"],
+        "kunyomi": ["わける", "わかる"],
+        "examples": [
+          { "jp": "十分", "en": "ten minutes" },
+          { "jp": "自分", "en": "oneself" },
+          { "jp": "分かる", "en": "to understand" }
+        ]
+      },
+      {
+        "kanji": "前",
+        "meaning": "before, front",
+        "onyomi": ["ゼン"],
+        "kunyomi": ["まえ"],
+        "examples": [
+          { "jp": "前", "en": "front, before" },
+          { "jp": "午前", "en": "morning, a.m." },
+          { "jp": "名前", "en": "name" }
+        ]
+      },
+      {
+        "kanji": "後",
+        "meaning": "after, behind",
+        "onyomi": ["ゴ", "コウ"],
+        "kunyomi": ["うしろ", "あと"],
+        "examples": [
+          { "jp": "後", "en": "after, behind" },
+          { "jp": "午後", "en": "afternoon, p.m." },
+          { "jp": "最後", "en": "last, final" }
+        ]
+      },
+      {
+        "kanji": "今",
+        "meaning": "now",
+        "onyomi": ["コン", "キン"],
+        "kunyomi": ["いま"],
+        "examples": [
+          { "jp": "今", "en": "now" },
+          { "jp": "今日", "en": "today" },
+          { "jp": "今月", "en": "this month" }
+        ]
+      },
+      {
+        "kanji": "先",
+        "meaning": "previous, ahead",
+        "onyomi": ["セン"],
+        "kunyomi": ["さき"],
+        "examples": [
+          { "jp": "先生", "en": "teacher" },
+          { "jp": "先月", "en": "last month" },
+          { "jp": "先に", "en": "ahead, first" }
+        ]
+      },
+      {
+        "kanji": "半",
+        "meaning": "half",
+        "onyomi": ["ハン"],
+        "kunyomi": ["なか"],
+        "examples": [
+          { "jp": "半分", "en": "half" },
+          { "jp": "一年半", "en": "one and a half years" },
+          { "jp": "三時半", "en": "3:30" }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "kanji": "夜",
+        "meaning": "night",
+        "onyomi": ["ヤ"],
+        "kunyomi": ["よ", "よる"],
+        "examples": [
+          { "jp": "夜", "en": "night" },
+          { "jp": "今夜", "en": "tonight" },
+          { "jp": "夜中", "en": "middle of the night" }
+        ]
+      },
+      {
+        "kanji": "朝",
+        "meaning": "morning",
+        "onyomi": ["チョウ"],
+        "kunyomi": ["あさ"],
+        "examples": [
+          { "jp": "朝", "en": "morning" },
+          { "jp": "今朝", "en": "this morning" },
+          { "jp": "毎朝", "en": "every morning" }
+        ]
+      },
+      {
+        "kanji": "昼",
+        "meaning": "daytime, noon",
+        "onyomi": ["チュウ"],
+        "kunyomi": ["ひる"],
+        "examples": [
+          { "jp": "昼", "en": "daytime, noon" },
+          { "jp": "昼ご飯", "en": "lunch" },
+          { "jp": "真昼", "en": "broad daylight" }
+        ]
+      },
+      {
+        "kanji": "私",
+        "meaning": "I, private",
+        "onyomi": ["シ"],
+        "kunyomi": ["わたし", "わたくし"],
+        "examples": [
+          { "jp": "私", "en": "I" },
+          { "jp": "私立", "en": "private (school, etc.)" },
+          { "jp": "私語", "en": "private talk" }
+        ]
+      },
+      {
+        "kanji": "家",
+        "meaning": "house, home, family",
+        "onyomi": ["カ", "ケ"],
+        "kunyomi": ["いえ", "うち"],
+        "examples": [
+          { "jp": "家", "en": "house, home" },
+          { "jp": "家族", "en": "family" },
+          { "jp": "大家", "en": "landlord" }
+        ]
+      },
+      {
+        "kanji": "会",
+        "meaning": "meet, association",
+        "onyomi": ["カイ", "エ"],
+        "kunyomi": ["あう"],
+        "examples": [
+          { "jp": "会う", "en": "to meet" },
+          { "jp": "会社", "en": "company" },
+          { "jp": "会話", "en": "conversation" }
+        ]
+      },
+      {
+        "kanji": "多",
+        "meaning": "many, much",
+        "onyomi": ["タ"],
+        "kunyomi": ["おおい"],
+        "examples": [
+          { "jp": "多い", "en": "many, much" },
+          { "jp": "多分", "en": "probably" },
+          { "jp": "多少", "en": "more or less" }
+        ]
+      },
+      {
+        "kanji": "少",
+        "meaning": "few, little",
+        "onyomi": ["ショウ"],
+        "kunyomi": ["すくない", "すこし"],
+        "examples": [
+          { "jp": "少ない", "en": "few, little" },
+          { "jp": "少し", "en": "a little" },
+          { "jp": "少年", "en": "boy, youth" }
+        ]
+      },
+      {
+        "kanji": "古",
+        "meaning": "old",
+        "onyomi": ["コ"],
+        "kunyomi": ["ふるい"],
+        "examples": [
+          { "jp": "古い", "en": "old" },
+          { "jp": "中古", "en": "second-hand" },
+          { "jp": "古代", "en": "ancient times" }
+        ]
+      },
+      {
+        "kanji": "新",
+        "meaning": "new",
+        "onyomi": ["シン"],
+        "kunyomi": ["あたらしい", "あらた"],
+        "examples": [
+          { "jp": "新しい", "en": "new" },
+          { "jp": "新聞", "en": "newspaper" },
+          { "jp": "新年", "en": "new year" }
+        ]
+      },
+      {
+        "kanji": "広",
+        "meaning": "wide, broad",
+        "onyomi": ["コウ"],
+        "kunyomi": ["ひろい", "ひろがる"],
+        "examples": [
+          { "jp": "広い", "en": "wide, spacious" },
+          { "jp": "広場", "en": "plaza" },
+          { "jp": "広告", "en": "advertisement" }
+        ]
+      },
+      {
+        "kanji": "安",
+        "meaning": "cheap, peaceful",
+        "onyomi": ["アン"],
+        "kunyomi": ["やすい"],
+        "examples": [
+          { "jp": "安い", "en": "cheap" },
+          { "jp": "安全", "en": "safe" },
+          { "jp": "安心", "en": "peace of mind" }
+        ]
+      },
+      {
+        "kanji": "思",
+        "meaning": "think, feel",
+        "onyomi": ["シ"],
+        "kunyomi": ["おもう"],
+        "examples": [
+          { "jp": "思う", "en": "to think" },
+          { "jp": "思い出", "en": "memory" },
+          { "jp": "意思", "en": "intention" }
+        ]
+      },
+      {
+        "kanji": "歩",
+        "meaning": "walk, step",
+        "onyomi": ["ホ", "ブ"],
+        "kunyomi": ["あるく", "あゆむ"],
+        "examples": [
+          { "jp": "歩く", "en": "to walk" },
+          { "jp": "散歩", "en": "walk, stroll" },
+          { "jp": "一歩", "en": "one step" }
+        ]
+      },
+      {
+        "kanji": "知",
+        "meaning": "know",
+        "onyomi": ["チ"],
+        "kunyomi": ["しる"],
+        "examples": [
+          { "jp": "知る", "en": "to know" },
+          { "jp": "知人", "en": "acquaintance" },
+          { "jp": "通知", "en": "notice" }
+        ]
+      },
+      {
+        "kanji": "走",
+        "meaning": "run",
+        "onyomi": ["ソウ"],
+        "kunyomi": ["はしる"],
+        "examples": [
+          { "jp": "走る", "en": "to run" },
+          { "jp": "走行", "en": "running, traveling" },
+          { "jp": "暴走", "en": "reckless running" }
+        ]
+      },
+      {
+        "kanji": "住",
+        "meaning": "live, reside",
+        "onyomi": ["ジュウ"],
+        "kunyomi": ["すむ", "すまう"],
+        "examples": [
+          { "jp": "住む", "en": "to live" },
+          { "jp": "住所", "en": "address" },
+          { "jp": "住宅", "en": "housing" }
+        ]
+      },
+      {
+        "kanji": "銀",
+        "meaning": "silver",
+        "onyomi": ["ギン"],
+        "kunyomi": [],
+        "examples": [
+          { "jp": "銀行", "en": "bank" },
+          { "jp": "銀色", "en": "silver color" },
+          { "jp": "水銀", "en": "mercury" }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "kanji": "方",
+        "meaning": "direction, person (polite)",
+        "onyomi": ["ホウ"],
+        "kunyomi": ["かた"],
+        "examples": [
+          { "jp": "方", "en": "direction; person (polite)" },
+          { "jp": "方法", "en": "method" },
+          { "jp": "夕方", "en": "evening time" }
+        ]
+      },
+      {
+        "kanji": "明",
+        "meaning": "bright, clear",
+        "onyomi": ["メイ", "ミョウ"],
+        "kunyomi": ["あかるい", "あきらか"],
+        "examples": [
+          { "jp": "明るい", "en": "bright" },
+          { "jp": "明日", "en": "tomorrow" },
+          { "jp": "説明", "en": "explanation" }
+        ]
+      },
+      {
+        "kanji": "寺",
+        "meaning": "temple",
+        "onyomi": ["ジ"],
+        "kunyomi": ["てら"],
+        "examples": [
+          { "jp": "寺", "en": "temple" },
+          { "jp": "お寺", "en": "temple (polite)" },
+          { "jp": "寺院", "en": "temple complex" }
+        ]
+      },
+      {
+        "kanji": "体",
+        "meaning": "body",
+        "onyomi": ["タイ", "テイ"],
+        "kunyomi": ["からだ"],
+        "examples": [
+          { "jp": "体", "en": "body" },
+          { "jp": "体力", "en": "physical strength" },
+          { "jp": "体育", "en": "physical education" }
+        ]
+      },
+      {
+        "kanji": "兄",
+        "meaning": "older brother",
+        "onyomi": ["ケイ", "キョウ"],
+        "kunyomi": ["あに"],
+        "examples": [
+          { "jp": "兄", "en": "older brother" },
+          { "jp": "お兄さん", "en": "older brother (polite)" },
+          { "jp": "兄弟", "en": "siblings (brothers)" }
+        ]
+      },
+      {
+        "kanji": "弟",
+        "meaning": "younger brother",
+        "onyomi": ["テイ", "ダイ"],
+        "kunyomi": ["おとうと"],
+        "examples": [
+          { "jp": "弟", "en": "younger brother" },
+          { "jp": "兄弟", "en": "siblings" },
+          { "jp": "弟子", "en": "disciple" }
+        ]
+      },
+      {
+        "kanji": "妹",
+        "meaning": "younger sister",
+        "onyomi": ["マイ"],
+        "kunyomi": ["いもうと"],
+        "examples": [
+          { "jp": "妹", "en": "younger sister" },
+          { "jp": "姉妹", "en": "sisters" },
+          { "jp": "妹さん", "en": "younger sister (someone else's)" }
+        ]
+      },
+      {
+        "kanji": "姉",
+        "meaning": "older sister",
+        "onyomi": ["シ"],
+        "kunyomi": ["あね"],
+        "examples": [
+          { "jp": "姉", "en": "older sister" },
+          { "jp": "お姉さん", "en": "older sister (polite)" },
+          { "jp": "姉妹", "en": "sisters" }
+        ]
+      },
+      {
+        "kanji": "牛",
+        "meaning": "cow, beef",
+        "onyomi": ["ギュウ"],
+        "kunyomi": ["うし"],
+        "examples": [
+          { "jp": "牛", "en": "cow" },
+          { "jp": "牛肉", "en": "beef" },
+          { "jp": "牛乳", "en": "milk" }
+        ]
+      },
+      {
+        "kanji": "作",
+        "meaning": "make, create",
+        "onyomi": ["サク", "サ"],
+        "kunyomi": ["つくる"],
+        "examples": [
+          { "jp": "作る", "en": "to make" },
+          { "jp": "作品", "en": "work, creation" },
+          { "jp": "作文", "en": "composition" }
+        ]
+      },
+      {
+        "kanji": "切",
+        "meaning": "cut",
+        "onyomi": ["セツ", "サイ"],
+        "kunyomi": ["きる", "きれる"],
+        "examples": [
+          { "jp": "切る", "en": "to cut" },
+          { "jp": "大切", "en": "important, precious" },
+          { "jp": "親切", "en": "kindness" }
+        ]
+      },
+      {
+        "kanji": "肉",
+        "meaning": "meat",
+        "onyomi": ["ニク"],
+        "kunyomi": [],
+        "examples": [
+          { "jp": "肉", "en": "meat" },
+          { "jp": "牛肉", "en": "beef" },
+          { "jp": "肉料理", "en": "meat dish" }
+        ]
+      },
+      {
+        "kanji": "門",
+        "meaning": "gate",
+        "onyomi": ["モン"],
+        "kunyomi": ["かど"],
+        "examples": [
+          { "jp": "門", "en": "gate" },
+          { "jp": "正門", "en": "main gate" },
+          { "jp": "専門", "en": "specialty" }
+        ]
+      },
+      {
+        "kanji": "止",
+        "meaning": "stop",
+        "onyomi": ["シ"],
+        "kunyomi": ["とまる", "とめる"],
+        "examples": [
+          { "jp": "止まる", "en": "to stop (intransitive)" },
+          { "jp": "止める", "en": "to stop (transitive)" },
+          { "jp": "禁止", "en": "prohibition" }
+        ]
+      },
+      {
+        "kanji": "自",
+        "meaning": "self",
+        "onyomi": ["ジ", "シ"],
+        "kunyomi": ["みずか", "おの"],
+        "examples": [
+          { "jp": "自分", "en": "oneself" },
+          { "jp": "自転車", "en": "bicycle" },
+          { "jp": "自由", "en": "freedom" }
+        ]
+      },
+      {
+        "kanji": "彼",
+        "meaning": "he, that",
+        "onyomi": ["ヒ"],
+        "kunyomi": ["かれ", "かの"],
+        "examples": [
+          { "jp": "彼", "en": "he, boyfriend" },
+          { "jp": "彼女", "en": "she, girlfriend" },
+          { "jp": "彼ら", "en": "they" }
+        ]
+      },
+      {
+        "kanji": "氏",
+        "meaning": "family name, Mr./Ms.",
+        "onyomi": ["シ"],
+        "kunyomi": ["うじ"],
+        "examples": [
+          { "jp": "氏名", "en": "full name" },
+          { "jp": "田中氏", "en": "Mr. Tanaka" },
+          { "jp": "源氏", "en": "Genji clan" }
+        ]
+      },
+      {
+        "kanji": "料",
+        "meaning": "materials, fee",
+        "onyomi": ["リョウ"],
+        "kunyomi": [],
+        "examples": [
+          { "jp": "料理", "en": "cooking, cuisine" },
+          { "jp": "送料", "en": "shipping fee" },
+          { "jp": "無料", "en": "free of charge" }
+        ]
+      },
+      {
+        "kanji": "理",
+        "meaning": "logic, reason",
+        "onyomi": ["リ"],
+        "kunyomi": ["ことわり"],
+        "examples": [
+          { "jp": "料理", "en": "cooking, cuisine" },
+          { "jp": "理由", "en": "reason" },
+          { "jp": "理解", "en": "understanding" }
+        ]
+      }
+    ]
+  }
+}

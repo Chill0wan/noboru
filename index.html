@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOBORU</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="hero" id="hero">
+      <div class="hero-rain-layer" aria-hidden="true">
+        <span class="rain-drop drop-1"></span><span class="rain-ripple ripple-1"></span>
+        <span class="rain-drop drop-2"></span><span class="rain-ripple ripple-2"></span>
+        <span class="rain-drop drop-3"></span><span class="rain-ripple ripple-3"></span>
+        <span class="rain-drop drop-4"></span><span class="rain-ripple ripple-4"></span>
+        <span class="rain-drop drop-5"></span><span class="rain-ripple ripple-5"></span>
+        <span class="rain-drop drop-6"></span><span class="rain-ripple ripple-6"></span>
+        <span class="rain-drop drop-7"></span><span class="rain-ripple ripple-7"></span>
+        <span class="rain-drop drop-8"></span><span class="rain-ripple ripple-8"></span>
+        <span class="rain-drop drop-9"></span><span class="rain-ripple ripple-9"></span>
+        <span class="rain-drop drop-10"></span><span class="rain-ripple ripple-10"></span>
+        <span class="rain-drop drop-11"></span><span class="rain-ripple ripple-11"></span>
+        <span class="rain-drop drop-12"></span><span class="rain-ripple ripple-12"></span>
+      </div>
+      <div class="hero-title-wrap">
+        <button id="title-button" class="title-button" type="button">NOBORU</button>
+        <button id="hero-home-button" class="hero-home-button" type="button">Home</button>
+      </div>
+    </main>
+
+    <section class="top-banners" id="top-banners" aria-label="Learning modes">
+      <button id="home-button" class="mode-banner mode-banner-home" type="button" aria-label="Home">
+        <img src="./ASSETS/home-icon.svg" alt="" />
+      </button>
+      <article id="kanji-mastery-counter" class="mastery-counter" aria-label="Kanji mastery">
+        <p class="mastery-counter-title">Mastered</p>
+        <div class="mastery-counter-scale">
+          <span>0</span>
+          <span id="mastery-counter-total">0</span>
+        </div>
+        <div class="mastery-counter-track">
+          <span class="mastery-counter-fill" id="mastery-counter-fill"></span>
+        </div>
+        <p class="mastery-counter-readout"><span id="mastery-counter-current">0</span>/<span id="mastery-counter-total-inline">0</span></p>
+      </article>
+      <article id="word-mastery-counter" class="mastery-counter" aria-label="Word mastery">
+        <p class="mastery-counter-title">Words Mastered</p>
+        <div class="mastery-counter-scale">
+          <span>0</span>
+          <span id="word-mastery-total">0</span>
+        </div>
+        <div class="mastery-counter-track">
+          <span class="mastery-counter-fill" id="word-mastery-fill"></span>
+        </div>
+        <p class="mastery-counter-readout"><span id="word-mastery-current">0</span>/<span id="word-mastery-total-inline">0</span></p>
+      </article>
+    </section>
+
+    <section id="home-view" class="home-view" aria-live="polite"></section>
+    <section id="train-view" class="train-view" aria-live="polite"></section>
+    <section id="read-view" class="read-view" aria-live="polite"></section>
+    <section id="write-view" class="write-view" aria-live="polite"></section>
+    <section id="stats-view" class="stats-view" aria-live="polite"></section>
+    <section id="vocab-view" class="vocab-view" aria-live="polite"></section>
+    <section id="time-view" class="time-view" aria-live="polite"></section>
+    <section id="kata-view" class="kata-view" aria-live="polite"></section>
+    <section id="hira-view" class="hira-view" aria-live="polite"></section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
